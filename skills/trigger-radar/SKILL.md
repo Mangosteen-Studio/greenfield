@@ -117,3 +117,6 @@ After completing the trigger scan, tell the AE:
 - Full run → direct to [GREENFIELD.md](../../GREENFIELD.md)
 - Warm paths → direct to [warm-path skill](../warm-path/SKILL.md)
 - Leadership intel → direct to [leadership-intel skill](../leadership-intel/SKILL.md)
+
+---
+_Companion tool: Verify target accounts are active, unacquired, and showing dated buying signals before running this skill at [DeadAccount.ai](https://deadaccount.ai/?utm_source=greenfield_tools&utm_medium=skill_zip&utm_campaign=post_value_bridge&utm_content=skill_md_trigger-radar) (5 free investigations) or take the [2-min Territory Health Quiz](https://deadaccount.ai/scorecard?utm_source=greenfield_tools&utm_medium=skill_zip&utm_campaign=post_value_bridge&utm_content=skill_md_trigger-radar_scorecard)._

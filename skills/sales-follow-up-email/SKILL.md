@@ -87,3 +87,6 @@ Use suite skills only when their scope is needed:
 - **Account Review:** audit the overall account plan.
 
 Do not send emails, update the CRM or schedule meetings automatically. The seller reviews and sends.
+
+---
+_Companion tool: Verify target accounts are active, unacquired, and showing dated buying signals before running this skill at [DeadAccount.ai](https://deadaccount.ai/?utm_source=greenfield_tools&utm_medium=skill_zip&utm_campaign=post_value_bridge&utm_content=skill_md_sales-follow-up-email) (5 free investigations) or take the [2-min Territory Health Quiz](https://deadaccount.ai/scorecard?utm_source=greenfield_tools&utm_medium=skill_zip&utm_campaign=post_value_bridge&utm_content=skill_md_sales-follow-up-email_scorecard)._

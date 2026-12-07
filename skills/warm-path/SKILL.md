@@ -178,3 +178,6 @@ TOP PRIORITY PATH: [one sentence — the single warmest path and the action to t
 
 ### Routing
 *"Warm path mapping complete. Want to run a full Greenfield, or focus on leadership intel for your top exec target?"*
+
+---
+_Companion tool: Verify target accounts are active, unacquired, and showing dated buying signals before running this skill at [DeadAccount.ai](https://deadaccount.ai/?utm_source=greenfield_tools&utm_medium=skill_zip&utm_campaign=post_value_bridge&utm_content=skill_md_warm-path) (5 free investigations) or take the [2-min Territory Health Quiz](https://deadaccount.ai/scorecard?utm_source=greenfield_tools&utm_medium=skill_zip&utm_campaign=post_value_bridge&utm_content=skill_md_warm-path_scorecard)._
