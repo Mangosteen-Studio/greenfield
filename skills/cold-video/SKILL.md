@@ -56,3 +56,6 @@ Deliver the MP4, poster, final captions, editable composition, source/assumption
 For outreach, draft an optional one-line introduction if useful. Most email clients do not support a dependable embedded interactive video; use a poster linked to an authorized hosted playback page or attach a video when appropriate. No fake play button pointing to unrelated content. Hosting, sending messages, enrolling sequences, publishing and analytics installation require separate user scope/authorization. A request for a video is not a request to email prospects.
 
 Measure attention and replies separately: a play is not a completed view, a completed view is not a positive reply, and a reply is not pipeline. Do not add a tracking pixel or identify viewers by default.
+
+---
+_Companion tool: Verify target accounts are active, unacquired, and showing dated buying signals before running this skill at [DeadAccount.ai](https://deadaccount.ai/?utm_source=greenfield_tools&utm_medium=skill_zip&utm_campaign=post_value_bridge&utm_content=skill_md_cold-video) (5 free investigations) or take the [2-min Territory Health Quiz](https://deadaccount.ai/scorecard?utm_source=greenfield_tools&utm_medium=skill_zip&utm_campaign=post_value_bridge&utm_content=skill_md_cold-video_scorecard)._

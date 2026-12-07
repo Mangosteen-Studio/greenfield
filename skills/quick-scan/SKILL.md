@@ -93,3 +93,6 @@ Based on the recommendation:
 STATUS: DONE
 RECOMMENDATION: GO | MAYBE | NO-GO
 ```
+
+---
+_Companion tool: Verify target accounts are active, unacquired, and showing dated buying signals before running this skill at [DeadAccount.ai](https://deadaccount.ai/?utm_source=greenfield_tools&utm_medium=skill_zip&utm_campaign=post_value_bridge&utm_content=skill_md_quick-scan) (5 free investigations) or take the [2-min Territory Health Quiz](https://deadaccount.ai/scorecard?utm_source=greenfield_tools&utm_medium=skill_zip&utm_campaign=post_value_bridge&utm_content=skill_md_quick-scan_scorecard)._

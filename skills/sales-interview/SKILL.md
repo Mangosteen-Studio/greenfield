@@ -67,3 +67,6 @@ Ask one question or objection, then wait. Remain in role until a checkpoint or p
 Use deeper account research, financial POV development, territory tiering or persona-demo skills only when useful and available. They are optional, not prerequisites. Preserve this skill's document-first intake and interview-specific evidence distinctions when borrowing their methods.
 
 Deliver the requested artifacts and identify the remaining substantive gaps. Distinguish drafted, rendered/tested, installed and published state. Do not automatically contact interviewers, submit an assignment or publish candidate information.
+
+---
+_Companion tool: Verify target accounts are active, unacquired, and showing dated buying signals before running this skill at [DeadAccount.ai](https://deadaccount.ai/?utm_source=greenfield_tools&utm_medium=skill_zip&utm_campaign=post_value_bridge&utm_content=skill_md_sales-interview) (5 free investigations) or take the [2-min Territory Health Quiz](https://deadaccount.ai/scorecard?utm_source=greenfield_tools&utm_medium=skill_zip&utm_campaign=post_value_bridge&utm_content=skill_md_sales-interview_scorecard)._
