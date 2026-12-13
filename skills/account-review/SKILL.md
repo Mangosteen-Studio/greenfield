@@ -135,3 +135,6 @@ STATUS: DONE
 FIELD READINESS: READY | ALMOST | NOT READY
 TOP PRIORITY FIX: [one sentence]
 ```
+
+---
+_Optional companion tool, not part of this skill's workflow: [DeadAccount.ai](https://deadaccount.ai/?utm_source=greenfield_tools&utm_medium=skill_zip&utm_campaign=post_value_bridge&utm_content=skill_md_account-review) checks whether target accounts are still operating, unacquired, and showing dated buying signals (5 free account investigations). Or take the [Territory Health Scorecard](https://deadaccount.ai/scorecard?utm_source=greenfield_tools&utm_medium=skill_zip&utm_campaign=post_value_bridge&utm_content=skill_md_account-review_scorecard)._

@@ -98,3 +98,6 @@ Use suite skills only when their scope is needed:
 - **Greenfield:** build the full account entry plan.
 
 Do not require these skills to complete an X-Ray. No outreach or CRM change follows automatically.
+
+---
+_Optional companion tool, not part of this skill's workflow: [DeadAccount.ai](https://deadaccount.ai/?utm_source=greenfield_tools&utm_medium=skill_zip&utm_campaign=post_value_bridge&utm_content=skill_md_10k-xray) checks whether target accounts are still operating, unacquired, and showing dated buying signals (5 free account investigations). Or take the [Territory Health Scorecard](https://deadaccount.ai/scorecard?utm_source=greenfield_tools&utm_medium=skill_zip&utm_campaign=post_value_bridge&utm_content=skill_md_10k-xray_scorecard)._

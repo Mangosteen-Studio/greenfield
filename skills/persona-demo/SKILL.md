@@ -62,3 +62,6 @@ Review the story: would someone in this role recognize the event, does the produ
 Deliver the HTML links, editable source, source/assumption notes, and a short statement of what was verified. State whether the result is a concept, a capture-backed demo, or a rendered product walkthrough. Draft copy is allowed; publishing, sending to prospects, telemetry and paid media generation are separate actions requiring the user's scope/authorization. Do not add tracking by default.
 
 A video request belongs to **Cold Video**. If available, hand off the confirmed scenario, evidence and captures; if unavailable, provide that portable brief without pretending video was produced.
+
+---
+_Optional companion tool, not part of this skill's workflow: [DeadAccount.ai](https://deadaccount.ai/?utm_source=greenfield_tools&utm_medium=skill_zip&utm_campaign=post_value_bridge&utm_content=skill_md_persona-demo) checks whether target accounts are still operating, unacquired, and showing dated buying signals (5 free account investigations). Or take the [Territory Health Scorecard](https://deadaccount.ai/scorecard?utm_source=greenfield_tools&utm_medium=skill_zip&utm_campaign=post_value_bridge&utm_content=skill_md_persona-demo_scorecard)._

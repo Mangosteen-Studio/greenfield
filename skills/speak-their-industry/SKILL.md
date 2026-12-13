@@ -83,3 +83,6 @@ Use suite skills only when their scope is needed:
 - **Sales Follow-Up Email:** write the recap after the real meeting.
 
 Do not contact buyers, book meetings or claim certifications on the seller's behalf.
+
+---
+_Optional companion tool, not part of this skill's workflow: [DeadAccount.ai](https://deadaccount.ai/?utm_source=greenfield_tools&utm_medium=skill_zip&utm_campaign=post_value_bridge&utm_content=skill_md_speak-their-industry) checks whether target accounts are still operating, unacquired, and showing dated buying signals (5 free account investigations). Or take the [Territory Health Scorecard](https://deadaccount.ai/scorecard?utm_source=greenfield_tools&utm_medium=skill_zip&utm_campaign=post_value_bridge&utm_content=skill_md_speak-their-industry_scorecard)._
