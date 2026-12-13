@@ -184,4 +184,4 @@ NEXT ACTION: [One sentence — what to do right now]
 ```
 
 ---
-_Companion tool: Verify target accounts are active, unacquired, and showing dated buying signals before running this skill at [DeadAccount.ai](https://deadaccount.ai/?utm_source=greenfield_tools&utm_medium=skill_zip&utm_campaign=post_value_bridge&utm_content=skill_md_leadership-intel) (5 free investigations) or take the [2-min Territory Health Quiz](https://deadaccount.ai/scorecard?utm_source=greenfield_tools&utm_medium=skill_zip&utm_campaign=post_value_bridge&utm_content=skill_md_leadership-intel_scorecard)._
+_Optional companion tool, not part of this skill's workflow: [DeadAccount.ai](https://deadaccount.ai/?utm_source=greenfield_tools&utm_medium=skill_zip&utm_campaign=post_value_bridge&utm_content=skill_md_leadership-intel) checks whether target accounts are still operating, unacquired, and showing dated buying signals (5 free account investigations). Or take the [Territory Health Scorecard](https://deadaccount.ai/scorecard?utm_source=greenfield_tools&utm_medium=skill_zip&utm_campaign=post_value_bridge&utm_content=skill_md_leadership-intel_scorecard)._
