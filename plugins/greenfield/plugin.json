@@ -1,0 +1,35 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "greenfield-quick-scan",
+  "version": "1.0.0",
+  "description": "Decide which sales accounts deserve time this week",
+  "homepage": "https://greenfield.tools/quick-scan/",
+  "author": {
+    "name": "Mangosteen Studio",
+    "url": "https://greenfield.tools/quick-scan/"
+  },
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Greenfield Quick Scan",
+        "shortDescription": "Decide which sales accounts deserve time this week",
+        "longDescription": "Evaluate one B2B account against what you sell. Get a pursue, monitor or park recommendation, dated evidence, a counterargument and one next step. Uses public research when browsing is available or material you supply. No background monitoring.",
+        "developerName": "Mangosteen Studio",
+        "category": "Productivity",
+        "websiteURL": "https://greenfield.tools/quick-scan/",
+        "supportURL": "https://github.com/Mangosteen-Studio/greenfield/issues",
+        "defaultPrompt": [
+          "Should I pursue this account this week?",
+          "I sell warehouse robotics. Check Costco for current buying signals.",
+          "What evidence would change my decision on this prospect?"
+        ],
+        "brandColor": "#078080",
+        "logo": "./assets/icon.png",
+        "composerIcon": "./assets/icon.png"
+      },
+      "onboardingSkill": "./skills/quick-scan/SKILL.md"
+    }
+  },
+  "license": "MIT",
+  "repository": "https://github.com/Mangosteen-Studio/greenfield"
+}

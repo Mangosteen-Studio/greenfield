@@ -1,0 +1,12 @@
+{
+  "name": "greenfield-tools",
+  "description": "Evidence-based account research for B2B sellers.",
+  "owner": {"name": "Mangosteen Studio", "url": "https://greenfield.tools"},
+  "plugins": [
+    {
+      "name": "greenfield-quick-scan",
+      "source": "./plugins/greenfield",
+      "description": "Check one account for fit and timing, then choose a next step."
+    }
+  ]
+}
