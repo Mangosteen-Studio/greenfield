@@ -1,0 +1,10 @@
+{
+  "name": "greenfield-quick-scan",
+  "version": "1.0.0",
+  "description": "Decide whether to pursue, monitor or park a B2B account using dated evidence, fit and a specific next step.",
+  "author": {"name": "Mangosteen Studio", "url": "https://greenfield.tools"},
+  "homepage": "https://greenfield.tools/quick-scan/",
+  "repository": "https://github.com/Mangosteen-Studio/greenfield",
+  "license": "MIT",
+  "keywords": ["sales", "account-research", "prospecting"]
+}
